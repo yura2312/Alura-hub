@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: api
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/database
+#    username: user
+#    password: password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  docker:
+    compose:
+      file: compose.yaml
+  flyway:
+    enabled: true
+
+
+
+secret: abc
